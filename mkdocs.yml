@@ -188,3 +188,7 @@ nav:
       - 04-portfolio/index.md
       - AI-Augmented Builds: 04-portfolio/ai-builds/index.md
       - HBnB: 04-portfolio/hbnb/index.md
+
+  - Build It Yourself:
+      - 05-build-it-yourself/index.md
+      - "Block 1: Tools": 05-build-it-yourself/tools.md
